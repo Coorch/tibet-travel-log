@@ -1,0 +1,3185 @@
+{
+  "meta": {
+    "title": "雪域十日",
+    "subtitle": "从万米云端到藏东南、山南五千米垭口与拉萨的影像行记",
+    "englishTag": "TIBET EXPEDITION · 2026.11.20 — 11.29",
+    "dateRange": "2026.11.20 — 2026.11.29",
+    "heroPhotoUrl": "photos/full/img_7999.jpg",
+    "totalDays": 10,
+    "totalPhotos": 98,
+    "totalStops": 32,
+    "landAltitudeMin": 2223,
+    "landAltitudeMax": 5040,
+    "flightAltitudeMax": 10268,
+    "landDistanceKm": 1388,
+    "flightDistanceKm": 1944,
+    "tibetBounds": [
+      [
+        90.545,
+        28.4915
+      ],
+      [
+        96.1026,
+        30.9111
+      ]
+    ]
+  },
+  "days": [
+    {
+      "id": "day-01",
+      "dayNumber": 1,
+      "date": "2026-11-20",
+      "dateLabel": "11 月 20 日",
+      "weekday": "周五",
+      "title": "启程前夜 · 成都候机",
+      "subtitle": "成都双流出发，奔赴高原的前奏",
+      "mode": "flight",
+      "photoCount": 1,
+      "altitudeMin": 488,
+      "altitudeMax": 488,
+      "stopIds": [
+        "stop-01"
+      ]
+    },
+    {
+      "id": "day-02",
+      "dayNumber": 2,
+      "date": "2026-11-21",
+      "dateLabel": "11 月 21 日",
+      "weekday": "周六",
+      "title": "万米云端入林芝 · 巴松措与新措",
+      "subtitle": "飞越横断雪山 → 巴松措 → 错高沟 → 新措秘境",
+      "mode": "mixed",
+      "photoCount": 23,
+      "altitudeMin": 3470,
+      "altitudeMax": 10268,
+      "stopIds": [
+        "stop-02",
+        "stop-03",
+        "stop-04",
+        "stop-05",
+        "stop-06"
+      ]
+    },
+    {
+      "id": "day-03",
+      "dayNumber": 3,
+      "date": "2026-11-22",
+      "dateLabel": "11 月 22 日",
+      "weekday": "周日",
+      "title": "越过云端垭口 · 西进山南",
+      "subtitle": "工布江达 → 桑日增期乡 4,981m 垭口黄昏",
+      "mode": "road",
+      "photoCount": 6,
+      "altitudeMin": 3497,
+      "altitudeMax": 4981,
+      "stopIds": [
+        "stop-07",
+        "stop-08",
+        "stop-09"
+      ]
+    },
+    {
+      "id": "day-04",
+      "dayNumber": 4,
+      "date": "2026-11-23",
+      "dateLabel": "11 月 23 日",
+      "weekday": "周一",
+      "title": "山南极境 · 五千米云脊与羊湖日落",
+      "subtitle": "曲松 → 雅拉香波 → 哲古 5,040m 极点 → 鲁日拉观景台",
+      "mode": "road",
+      "photoCount": 13,
+      "altitudeMin": 4498,
+      "altitudeMax": 5040,
+      "stopIds": [
+        "stop-10",
+        "stop-11",
+        "stop-12",
+        "stop-13",
+        "stop-14"
+      ]
+    },
+    {
+      "id": "day-05",
+      "dayNumber": 5,
+      "date": "2026-11-24",
+      "dateLabel": "11 月 24 日",
+      "weekday": "周二",
+      "title": "日光之城 · 拉萨红白墙",
+      "subtitle": "贡嘎雅江晨光 → 拉萨城关区 · 布达拉宫",
+      "mode": "road",
+      "photoCount": 5,
+      "altitudeMin": 3299,
+      "altitudeMax": 3712,
+      "stopIds": [
+        "stop-15",
+        "stop-16"
+      ]
+    },
+    {
+      "id": "day-06",
+      "dayNumber": 6,
+      "date": "2026-11-25",
+      "dateLabel": "11 月 25 日",
+      "weekday": "周三",
+      "title": "念青唐古拉深处 · 嘉黎与尼屋",
+      "subtitle": "阿扎镇达孜村 → 尼屋乡 4,557m 荒原雪谷",
+      "mode": "road",
+      "photoCount": 10,
+      "altitudeMin": 4052,
+      "altitudeMax": 4557,
+      "stopIds": [
+        "stop-17",
+        "stop-18",
+        "stop-19"
+      ]
+    },
+    {
+      "id": "day-07",
+      "dayNumber": 7,
+      "date": "2026-11-26",
+      "dateLabel": "11 月 26 日",
+      "weekday": "周四",
+      "title": "垂直落差 · 易贡藏布直下深谷",
+      "subtitle": "波密八盖乡 → 日卡村 → 龙普村 → 易贡乡 2,223m 暮色雪峰",
+      "mode": "road",
+      "photoCount": 15,
+      "altitudeMin": 2223,
+      "altitudeMax": 3374,
+      "stopIds": [
+        "stop-20",
+        "stop-21",
+        "stop-22",
+        "stop-23",
+        "stop-24"
+      ]
+    },
+    {
+      "id": "day-08",
+      "dayNumber": 8,
+      "date": "2026-11-27",
+      "dateLabel": "11 月 27 日",
+      "weekday": "周五",
+      "title": "波密秘境 · 倾多镇与玉许雪谷",
+      "subtitle": "倾多镇 → 玉许乡亚它村 → 则普村与谷村",
+      "mode": "road",
+      "photoCount": 10,
+      "altitudeMin": 2925,
+      "altitudeMax": 3353,
+      "stopIds": [
+        "stop-25",
+        "stop-26",
+        "stop-27"
+      ]
+    },
+    {
+      "id": "day-09",
+      "dayNumber": 9,
+      "date": "2026-11-28",
+      "dateLabel": "11 月 28 日",
+      "weekday": "周六",
+      "title": "终章盛景 · 墨脱公路、色季拉与南迦巴瓦",
+      "subtitle": "帮辛乡 → 鲁朗 → 色季拉山 4,475m → 派镇南迦巴瓦日照金山",
+      "mode": "road",
+      "photoCount": 12,
+      "altitudeMin": 2683,
+      "altitudeMax": 4475,
+      "stopIds": [
+        "stop-28",
+        "stop-29",
+        "stop-30",
+        "stop-31"
+      ]
+    },
+    {
+      "id": "day-10",
+      "dayNumber": 10,
+      "date": "2026-11-29",
+      "dateLabel": "11 月 29 日",
+      "weekday": "周日",
+      "title": "云端回望 · 告别雪域",
+      "subtitle": "林芝起飞爬升至 6,328m，从舷窗最后回望藏东南",
+      "mode": "flight",
+      "photoCount": 3,
+      "altitudeMin": 5800,
+      "altitudeMax": 6500,
+      "stopIds": [
+        "stop-32"
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "id": "stop-01",
+      "index": 1,
+      "dayId": "day-01",
+      "date": "2026-11-20",
+      "mode": "flight",
+      "title": "成都双流 · 启程前夕",
+      "region": "四川省 · 成都市 · 双流区西航港",
+      "timeRange": "20:51",
+      "latitude": 30.56893,
+      "longitude": 103.97753,
+      "altitudeMin": 488,
+      "altitudeMax": 488,
+      "altitudeAvg": 488,
+      "recommendedZoom": 8.5,
+      "note": "行囊已备，在海拔 488 米的成都夜色里按下旅程的第一下快门，次日清晨即将飞越横断山脉。",
+      "photos": [
+        {
+          "id": "img_7676",
+          "filename": "IMG_7676.HEIC",
+          "fullUrl": "photos/full/img_7676.jpg",
+          "thumbUrl": "photos/thumb/img_7676.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-20 20:51:05",
+          "timeLabel": "20:51",
+          "latitude": 30.56893,
+          "longitude": 103.97753,
+          "altitude": 488,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-02",
+      "index": 2,
+      "dayId": "day-02",
+      "date": "2026-11-21",
+      "mode": "flight",
+      "title": "万米航拍 · 飞越甘孜至昌都雪山群",
+      "region": "四川甘孜白玉县上空 → 西藏昌都上空",
+      "timeRange": "07:48 — 08:18",
+      "latitude": 30.6846,
+      "longitude": 98.21728,
+      "altitudeMin": 9677,
+      "altitudeMax": 10268,
+      "altitudeAvg": 10030,
+      "recommendedZoom": 7.2,
+      "note": "清晨 7:48 至 8:18，巡航高度攀升至 10,268 米。舷窗外是连绵无尽的横断山与念青唐古拉白色脊线。",
+      "photos": [
+        {
+          "id": "img_7698",
+          "filename": "IMG_7698.HEIC",
+          "fullUrl": "photos/full/img_7698.jpg",
+          "thumbUrl": "photos/thumb/img_7698.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 07:48:24",
+          "timeLabel": "07:48",
+          "latitude": 30.8424,
+          "longitude": 99.7713,
+          "altitude": 10208,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7706",
+          "filename": "IMG_7706.HEIC",
+          "fullUrl": "photos/full/img_7706.jpg",
+          "thumbUrl": "photos/thumb/img_7706.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 08:03:01",
+          "timeLabel": "08:03",
+          "latitude": 30.84609,
+          "longitude": 99.46747,
+          "altitude": 10268,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7710",
+          "filename": "IMG_7710.HEIC",
+          "fullUrl": "photos/full/img_7710.jpg",
+          "thumbUrl": "photos/thumb/img_7710.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-21 08:04:52",
+          "timeLabel": "08:04",
+          "latitude": 30.84609,
+          "longitude": 99.46747,
+          "altitude": 10268,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7717",
+          "filename": "IMG_7717.HEIC",
+          "fullUrl": "photos/full/img_7717.jpg",
+          "thumbUrl": "photos/thumb/img_7717.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-21 08:17:35",
+          "timeLabel": "08:17",
+          "latitude": 30.46228,
+          "longitude": 96.33733,
+          "altitude": 9728,
+          "gpsEstimated": true,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7719",
+          "filename": "IMG_7719.HEIC",
+          "fullUrl": "photos/full/img_7719.jpg",
+          "thumbUrl": "photos/thumb/img_7719.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 08:18:47",
+          "timeLabel": "08:18",
+          "latitude": 30.42617,
+          "longitude": 96.04281,
+          "altitude": 9677,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-03",
+      "index": 3,
+      "dayId": "day-02",
+      "date": "2026-11-21",
+      "mode": "road",
+      "title": "巴松措与结巴村湖畔",
+      "region": "林芝市 · 工布江达县 · 错高乡结巴村",
+      "timeRange": "12:51 — 13:32",
+      "latitude": 30.00662,
+      "longitude": 93.95735,
+      "altitudeMin": 3470,
+      "altitudeMax": 3481,
+      "altitudeAvg": 3476,
+      "recommendedZoom": 12.6,
+      "note": "落地林芝后驶入工布江达。冬日晴空下的巴松措呈现冷冽的碧玉色，雪峰在海拔 3,480 米的湖面尽头静静矗立。",
+      "photos": [
+        {
+          "id": "img_7750",
+          "filename": "IMG_7750.HEIC",
+          "fullUrl": "photos/full/img_7750.jpg",
+          "thumbUrl": "photos/thumb/img_7750.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 12:51:19",
+          "timeLabel": "12:51",
+          "latitude": 30.00448,
+          "longitude": 93.94113,
+          "altitude": 3481,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7751",
+          "filename": "IMG_7751.HEIC",
+          "fullUrl": "photos/full/img_7751.jpg",
+          "thumbUrl": "photos/thumb/img_7751.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 13:01:58",
+          "timeLabel": "13:01",
+          "latitude": 30.00449,
+          "longitude": 93.94005,
+          "altitude": 3476,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7753",
+          "filename": "IMG_7753.heic",
+          "fullUrl": "photos/full/img_7753.jpg",
+          "thumbUrl": "photos/thumb/img_7753.jpg",
+          "width": 2048,
+          "height": 690,
+          "aspectRatio": 2.968,
+          "capturedAt": "2026-11-21 13:02:54",
+          "timeLabel": "13:02",
+          "latitude": 30.00456,
+          "longitude": 93.94003,
+          "altitude": 3477,
+          "gpsEstimated": false,
+          "isPanorama": true,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7754",
+          "filename": "IMG_7754.HEIC",
+          "fullUrl": "photos/full/img_7754.jpg",
+          "thumbUrl": "photos/thumb/img_7754.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 13:04:16",
+          "timeLabel": "13:04",
+          "latitude": 30.00453,
+          "longitude": 93.94004,
+          "altitude": 3470,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7756",
+          "filename": "IMG_7756.HEIC",
+          "fullUrl": "photos/full/img_7756.jpg",
+          "thumbUrl": "photos/thumb/img_7756.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 13:14:13",
+          "timeLabel": "13:14",
+          "latitude": 30.00402,
+          "longitude": 93.96491,
+          "altitude": 3481,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7757",
+          "filename": "IMG_7757.HEIC",
+          "fullUrl": "photos/full/img_7757.jpg",
+          "thumbUrl": "photos/thumb/img_7757.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 13:20:10",
+          "timeLabel": "13:20",
+          "latitude": 30.00969,
+          "longitude": 93.98865,
+          "altitude": 3478,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7760",
+          "filename": "IMG_7760.HEIC",
+          "fullUrl": "photos/full/img_7760.jpg",
+          "thumbUrl": "photos/thumb/img_7760.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 13:31:53",
+          "timeLabel": "13:31",
+          "latitude": 30.01056,
+          "longitude": 93.97201,
+          "altitude": 3472,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7761",
+          "filename": "IMG_7761.HEIC",
+          "fullUrl": "photos/full/img_7761.jpg",
+          "thumbUrl": "photos/thumb/img_7761.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 13:32:05",
+          "timeLabel": "13:32",
+          "latitude": 30.01059,
+          "longitude": 93.97201,
+          "altitude": 3473,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-04",
+      "index": 4,
+      "dayId": "day-02",
+      "date": "2026-11-21",
+      "mode": "road",
+      "title": "错高沟 · 深入新措河谷",
+      "region": "林芝市 · 工布江达县 · 错高乡",
+      "timeRange": "14:20 — 15:23",
+      "latitude": 30.04819,
+      "longitude": 94.09392,
+      "altitudeMin": 3669,
+      "altitudeMax": 3844,
+      "altitudeAvg": 3739,
+      "recommendedZoom": 12.4,
+      "note": "沿错高沟一路向东北爬升，海拔从 3,669 米抬升至 3,844 米，原始冷杉林与冰川融水河谷在身侧渐次展开。",
+      "photos": [
+        {
+          "id": "img_7764",
+          "filename": "IMG_7764.HEIC",
+          "fullUrl": "photos/full/img_7764.jpg",
+          "thumbUrl": "photos/thumb/img_7764.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-21 14:20:52",
+          "timeLabel": "14:20",
+          "latitude": 30.01597,
+          "longitude": 94.03518,
+          "altitude": 3670,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7765",
+          "filename": "IMG_7765.HEIC",
+          "fullUrl": "photos/full/img_7765.jpg",
+          "thumbUrl": "photos/thumb/img_7765.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 14:21:04",
+          "timeLabel": "14:21",
+          "latitude": 30.01596,
+          "longitude": 94.03518,
+          "altitude": 3669,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7767",
+          "filename": "IMG_7767.HEIC",
+          "fullUrl": "photos/full/img_7767.jpg",
+          "thumbUrl": "photos/thumb/img_7767.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 14:36:16",
+          "timeLabel": "14:36",
+          "latitude": 30.04161,
+          "longitude": 94.08554,
+          "altitude": 3733,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7769",
+          "filename": "IMG_7769.HEIC",
+          "fullUrl": "photos/full/img_7769.jpg",
+          "thumbUrl": "photos/thumb/img_7769.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 14:41:25",
+          "timeLabel": "14:41",
+          "latitude": 30.04376,
+          "longitude": 94.09087,
+          "altitude": 3739,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7770",
+          "filename": "IMG_7770.HEIC",
+          "fullUrl": "photos/full/img_7770.jpg",
+          "thumbUrl": "photos/thumb/img_7770.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-21 14:59:11",
+          "timeLabel": "14:59",
+          "latitude": 30.07222,
+          "longitude": 94.14262,
+          "altitude": 3781,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7776",
+          "filename": "IMG_7776.HEIC",
+          "fullUrl": "photos/full/img_7776.jpg",
+          "thumbUrl": "photos/thumb/img_7776.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-21 15:23:39",
+          "timeLabel": "15:23",
+          "latitude": 30.09962,
+          "longitude": 94.17413,
+          "altitude": 3844,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-05",
+      "index": 5,
+      "dayId": "day-02",
+      "date": "2026-11-21",
+      "mode": "road",
+      "title": "新措 · 3,907m 冰川秘境",
+      "region": "林芝市 · 工布江达县 · 错高乡新措",
+      "timeRange": "15:54 — 15:58",
+      "latitude": 30.10738,
+      "longitude": 94.18554,
+      "altitudeMin": 3906,
+      "altitudeMax": 3907,
+      "altitudeAvg": 3906,
+      "recommendedZoom": 13.4,
+      "note": "抵达海拔 3,907 米的新措。远离主路喧嚣，四面雪山、草甸与冰蚀湖构成纯粹的冷色调高原画卷。",
+      "photos": [
+        {
+          "id": "img_7778",
+          "filename": "IMG_7778.HEIC",
+          "fullUrl": "photos/full/img_7778.jpg",
+          "thumbUrl": "photos/thumb/img_7778.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 15:54:30",
+          "timeLabel": "15:54",
+          "latitude": 30.10736,
+          "longitude": 94.1855,
+          "altitude": 3906,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7779",
+          "filename": "IMG_7779.HEIC",
+          "fullUrl": "photos/full/img_7779.jpg",
+          "thumbUrl": "photos/thumb/img_7779.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 15:54:57",
+          "timeLabel": "15:54",
+          "latitude": 30.10734,
+          "longitude": 94.18553,
+          "altitude": 3907,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7781",
+          "filename": "IMG_7781.HEIC",
+          "fullUrl": "photos/full/img_7781.jpg",
+          "thumbUrl": "photos/thumb/img_7781.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-21 15:58:49",
+          "timeLabel": "15:58",
+          "latitude": 30.10742,
+          "longitude": 94.1856,
+          "altitude": 3906,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-06",
+      "index": 6,
+      "dayId": "day-02",
+      "date": "2026-11-21",
+      "mode": "road",
+      "title": "杂拉村暮色折返",
+      "region": "林芝市 · 工布江达县 · 错高乡杂拉",
+      "timeRange": "17:54",
+      "latitude": 30.2047,
+      "longitude": 93.97801,
+      "altitudeMin": 3501,
+      "altitudeMax": 3501,
+      "altitudeAvg": 3501,
+      "recommendedZoom": 12.2,
+      "note": "傍晚 17:54 离开深谷，暮光洒在 3,501 米的藏东河谷之上，结束了初入雪域的充实一日。",
+      "photos": [
+        {
+          "id": "img_7784",
+          "filename": "IMG_7784.HEIC",
+          "fullUrl": "photos/full/img_7784.jpg",
+          "thumbUrl": "photos/thumb/img_7784.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-21 17:54:48",
+          "timeLabel": "17:54",
+          "latitude": 30.2047,
+          "longitude": 93.97801,
+          "altitude": 3501,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-07",
+      "index": 7,
+      "dayId": "day-03",
+      "date": "2026-11-22",
+      "mode": "road",
+      "title": "工布江达西行 · 朱拉乡晨光",
+      "region": "林芝市 · 工布江达县 · 朱拉乡白拉村",
+      "timeRange": "09:43 — 11:14",
+      "latitude": 30.04878,
+      "longitude": 93.79308,
+      "altitudeMin": 3497,
+      "altitudeMax": 3514,
+      "altitudeAvg": 3506,
+      "recommendedZoom": 11.2,
+      "note": "告别巴松措，沿尼洋河谷一路向西推进，在 3,500 米的高原晨色里开启翻山入山南的长途穿越。",
+      "photos": [
+        {
+          "id": "img_7789",
+          "filename": "IMG_7789.HEIC",
+          "fullUrl": "photos/full/img_7789.jpg",
+          "thumbUrl": "photos/thumb/img_7789.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-22 09:43:07",
+          "timeLabel": "09:43",
+          "latitude": 30.00123,
+          "longitude": 93.98013,
+          "altitude": 3514,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7792",
+          "filename": "IMG_7792.HEIC",
+          "fullUrl": "photos/full/img_7792.jpg",
+          "thumbUrl": "photos/thumb/img_7792.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-22 11:14:36",
+          "timeLabel": "11:14",
+          "latitude": 30.09633,
+          "longitude": 93.60603,
+          "altitude": 3497,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-08",
+      "index": 8,
+      "dayId": "day-03",
+      "date": "2026-11-22",
+      "mode": "road",
+      "title": "桑日增期乡 · 4,981m 垭口黄昏",
+      "region": "山南市 · 桑日县 · 增期乡",
+      "timeRange": "17:31 — 17:37",
+      "latitude": 29.78017,
+      "longitude": 92.37454,
+      "altitudeMin": 4954,
+      "altitudeMax": 4981,
+      "altitudeAvg": 4965,
+      "recommendedZoom": 12.5,
+      "note": "午后海拔骤升近 1,500 米。傍晚 17:31 登临 4,981 米高海拔垭口，凛冽寒风中第一次真正触及五千米云脊。",
+      "photos": [
+        {
+          "id": "img_7794",
+          "filename": "IMG_7794.HEIC",
+          "fullUrl": "photos/full/img_7794.jpg",
+          "thumbUrl": "photos/thumb/img_7794.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-22 17:31:28",
+          "timeLabel": "17:31",
+          "latitude": 29.78056,
+          "longitude": 92.3728,
+          "altitude": 4981,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7795",
+          "filename": "IMG_7795.HEIC",
+          "fullUrl": "photos/full/img_7795.jpg",
+          "thumbUrl": "photos/thumb/img_7795.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-22 17:35:07",
+          "timeLabel": "17:35",
+          "latitude": 29.78025,
+          "longitude": 92.37509,
+          "altitude": 4961,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7796",
+          "filename": "IMG_7796.HEIC",
+          "fullUrl": "photos/full/img_7796.jpg",
+          "thumbUrl": "photos/thumb/img_7796.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-22 17:37:21",
+          "timeLabel": "17:37",
+          "latitude": 29.77969,
+          "longitude": 92.37573,
+          "altitude": 4954,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-09",
+      "index": 9,
+      "dayId": "day-03",
+      "date": "2026-11-22",
+      "mode": "road",
+      "title": "帮贡村暮色下行",
+      "region": "山南市 · 桑日县 · 增期乡帮贡村",
+      "timeRange": "18:40",
+      "latitude": 29.51195,
+      "longitude": 92.37668,
+      "altitudeMin": 4367,
+      "altitudeMax": 4367,
+      "altitudeAvg": 4367,
+      "recommendedZoom": 12.0,
+      "note": "翻过垭口后盘山而下，在海拔 4,367 米的帮贡村一带追逐最后一缕高原晚霞。",
+      "photos": [
+        {
+          "id": "img_7799",
+          "filename": "IMG_7799.HEIC",
+          "fullUrl": "photos/full/img_7799.jpg",
+          "thumbUrl": "photos/thumb/img_7799.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-22 18:40:50",
+          "timeLabel": "18:40",
+          "latitude": 29.51195,
+          "longitude": 92.37668,
+          "altitude": 4367,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-10",
+      "index": 10,
+      "dayId": "day-04",
+      "date": "2026-11-23",
+      "mode": "road",
+      "title": "曲松邱多江 · 5,000m 垭口初遇",
+      "region": "山南市 · 曲松县 · 邱多江乡",
+      "timeRange": "13:28",
+      "latitude": 28.8339,
+      "longitude": 92.03803,
+      "altitudeMin": 5000,
+      "altitudeMax": 5000,
+      "altitudeAvg": 5000,
+      "recommendedZoom": 12.4,
+      "note": "行程第四日进入山南核心高寒带，午后在邱多江乡直接站上整整 5,000 米的高度。",
+      "photos": [
+        {
+          "id": "img_7807",
+          "filename": "IMG_7807.HEIC",
+          "fullUrl": "photos/full/img_7807.jpg",
+          "thumbUrl": "photos/thumb/img_7807.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-23 13:28:42",
+          "timeLabel": "13:28",
+          "latitude": 28.8339,
+          "longitude": 92.03803,
+          "altitude": 5000,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7808",
+          "filename": "IMG_7808.HEIC",
+          "fullUrl": "photos/full/img_7808.jpg",
+          "thumbUrl": "photos/thumb/img_7808.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-23 13:28:47",
+          "timeLabel": "13:28",
+          "latitude": 28.8339,
+          "longitude": 92.03803,
+          "altitude": 5000,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-11",
+      "index": 11,
+      "dayId": "day-04",
+      "date": "2026-11-23",
+      "mode": "road",
+      "title": "乃东亚堆乡 · 雅拉香波雪山脚下",
+      "region": "山南市 · 乃东区 · 亚堆乡",
+      "timeRange": "15:15 — 15:34",
+      "latitude": 28.81059,
+      "longitude": 91.91111,
+      "altitudeMin": 4862,
+      "altitudeMax": 4883,
+      "altitudeAvg": 4876,
+      "recommendedZoom": 12.8,
+      "note": "行至亚堆乡海拔 4,880 米的高寒牧场，近距离仰望藏南神山雅拉香波的冷峻冰雪山体。",
+      "photos": [
+        {
+          "id": "img_7809",
+          "filename": "IMG_7809.HEIC",
+          "fullUrl": "photos/full/img_7809.jpg",
+          "thumbUrl": "photos/thumb/img_7809.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 15:15:43",
+          "timeLabel": "15:15",
+          "latitude": 28.81188,
+          "longitude": 91.9105,
+          "altitude": 4862,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7811",
+          "filename": "IMG_7811.HEIC",
+          "fullUrl": "photos/full/img_7811.jpg",
+          "thumbUrl": "photos/thumb/img_7811.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 15:27:23",
+          "timeLabel": "15:27",
+          "latitude": 28.81025,
+          "longitude": 91.91147,
+          "altitude": 4883,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7815",
+          "filename": "IMG_7815.HEIC",
+          "fullUrl": "photos/full/img_7815.jpg",
+          "thumbUrl": "photos/thumb/img_7815.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-23 15:32:56",
+          "timeLabel": "15:32",
+          "latitude": 28.81004,
+          "longitude": 91.91125,
+          "altitude": 4878,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7817",
+          "filename": "IMG_7817.HEIC",
+          "fullUrl": "photos/full/img_7817.jpg",
+          "thumbUrl": "photos/thumb/img_7817.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 15:34:26",
+          "timeLabel": "15:34",
+          "latitude": 28.8102,
+          "longitude": 91.91122,
+          "altitude": 4880,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-12",
+      "index": 12,
+      "dayId": "day-04",
+      "date": "2026-11-23",
+      "mode": "road",
+      "title": "措美哲古 · 5,040m 全程陆地极点",
+      "region": "山南市 · 措美县 · 哲古镇",
+      "timeRange": "16:56",
+      "latitude": 28.79149,
+      "longitude": 91.7615,
+      "altitudeMin": 5040,
+      "altitudeMax": 5040,
+      "altitudeAvg": 5040,
+      "recommendedZoom": 12.6,
+      "note": "16:56 抵达海拔 5,040 米的哲古高原——这是整趟十日旅程中双脚抵达的最高陆地海拔。",
+      "photos": [
+        {
+          "id": "img_7834",
+          "filename": "IMG_7834.HEIC",
+          "fullUrl": "photos/full/img_7834.jpg",
+          "thumbUrl": "photos/thumb/img_7834.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 16:56:45",
+          "timeLabel": "16:56",
+          "latitude": 28.79149,
+          "longitude": 91.7615,
+          "altitude": 5040,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ],
+      "isHighestLandPeak": true
+    },
+    {
+      "id": "stop-13",
+      "index": 13,
+      "dayId": "day-04",
+      "date": "2026-11-23",
+      "mode": "road",
+      "title": "羊卓雍措东岸 · 康玛村暮光",
+      "region": "山南市 · 浪卡子县 · 张达乡康玛村",
+      "timeRange": "18:25",
+      "latitude": 28.98123,
+      "longitude": 90.9641,
+      "altitudeMin": 4498,
+      "altitudeMax": 4498,
+      "altitudeAvg": 4498,
+      "recommendedZoom": 12.0,
+      "note": "向西驰骋八十公里，傍晚 18:25 切入羊卓雍措湖畔，4,498 米的圣湖在夕阳斜照下泛起深邃幽蓝。",
+      "photos": [
+        {
+          "id": "img_7837",
+          "filename": "IMG_7837.HEIC",
+          "fullUrl": "photos/full/img_7837.jpg",
+          "thumbUrl": "photos/thumb/img_7837.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 18:25:23",
+          "timeLabel": "18:25",
+          "latitude": 28.98123,
+          "longitude": 90.9641,
+          "altitude": 4498,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-14",
+      "index": 14,
+      "dayId": "day-04",
+      "date": "2026-11-23",
+      "mode": "road",
+      "title": "鲁日拉观景台 · 五千米俯瞰羊湖日落",
+      "region": "山南市 · 浪卡子县 · 张达乡鲁日拉观景台",
+      "timeRange": "18:47 — 19:05",
+      "latitude": 29.04059,
+      "longitude": 90.9217,
+      "altitudeMin": 4998,
+      "altitudeMax": 5005,
+      "altitudeAvg": 5001,
+      "recommendedZoom": 13.0,
+      "note": "18:47 登上 5,005 米的鲁日拉观景台。云层压低，夕阳将连绵山脊镀上冷暖交织的余晖，俯瞰羊湖渐入蓝调夜幕。",
+      "photos": [
+        {
+          "id": "img_7839",
+          "filename": "IMG_7839.HEIC",
+          "fullUrl": "photos/full/img_7839.jpg",
+          "thumbUrl": "photos/thumb/img_7839.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 18:47:37",
+          "timeLabel": "18:47",
+          "latitude": 29.0408,
+          "longitude": 90.92166,
+          "altitude": 5005,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7840",
+          "filename": "IMG_7840.HEIC",
+          "fullUrl": "photos/full/img_7840.jpg",
+          "thumbUrl": "photos/thumb/img_7840.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 18:47:49",
+          "timeLabel": "18:47",
+          "latitude": 29.04076,
+          "longitude": 90.92166,
+          "altitude": 5002,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7842",
+          "filename": "IMG_7842.HEIC",
+          "fullUrl": "photos/full/img_7842.jpg",
+          "thumbUrl": "photos/thumb/img_7842.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 18:49:28",
+          "timeLabel": "18:49",
+          "latitude": 29.04028,
+          "longitude": 90.92157,
+          "altitude": 4998,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7844",
+          "filename": "IMG_7844.HEIC",
+          "fullUrl": "photos/full/img_7844.jpg",
+          "thumbUrl": "photos/thumb/img_7844.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-23 18:59:57",
+          "timeLabel": "18:59",
+          "latitude": 29.04076,
+          "longitude": 90.92205,
+          "altitude": 5001,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7847",
+          "filename": "IMG_7847.HEIC",
+          "fullUrl": "photos/full/img_7847.jpg",
+          "thumbUrl": "photos/thumb/img_7847.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-23 19:05:03",
+          "timeLabel": "19:05",
+          "latitude": 29.04034,
+          "longitude": 90.92155,
+          "altitude": 4999,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-15",
+      "index": 15,
+      "dayId": "day-05",
+      "date": "2026-11-24",
+      "mode": "road",
+      "title": "贡嘎甲竹林 · 晨光雅江北上",
+      "region": "山南市 · 贡嘎县 · 甲竹林镇",
+      "timeRange": "08:23",
+      "latitude": 29.29161,
+      "longitude": 90.89499,
+      "altitudeMin": 3571,
+      "altitudeMax": 3571,
+      "altitudeAvg": 3571,
+      "recommendedZoom": 11.8,
+      "note": "清晨 08:23 离开羊湖高地，海拔回落至 3,571 米，沿雅鲁藏布江宽谷迎着朝阳驶往拉萨。",
+      "photos": [
+        {
+          "id": "img_7851",
+          "filename": "IMG_7851.HEIC",
+          "fullUrl": "photos/full/img_7851.jpg",
+          "thumbUrl": "photos/thumb/img_7851.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-24 08:23:49",
+          "timeLabel": "08:23",
+          "latitude": 29.29161,
+          "longitude": 90.89499,
+          "altitude": 3571,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-16",
+      "index": 16,
+      "dayId": "day-05",
+      "date": "2026-11-24",
+      "mode": "road",
+      "title": "拉萨 · 布达拉宫",
+      "region": "拉萨市 · 城关区 · 吉崩岗 / 布达拉宫",
+      "timeRange": "10:25 — 12:22",
+      "latitude": 29.65672,
+      "longitude": 91.11762,
+      "altitudeMin": 3299,
+      "altitudeMax": 3712,
+      "altitudeAvg": 3578,
+      "recommendedZoom": 14.5,
+      "note": "上午 10:25 至正午，在日光之城的清澈蓝天下绕行布达拉宫。红白宫墙在海拔 3,650 米的高原阳光里格外庄严。",
+      "photos": [
+        {
+          "id": "img_7852",
+          "filename": "IMG_7852.HEIC",
+          "fullUrl": "photos/full/img_7852.jpg",
+          "thumbUrl": "photos/thumb/img_7852.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-24 10:25:31",
+          "timeLabel": "10:25",
+          "latitude": 29.65638,
+          "longitude": 91.11805,
+          "altitude": 3651,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7855",
+          "filename": "IMG_7855.HEIC",
+          "fullUrl": "photos/full/img_7855.jpg",
+          "thumbUrl": "photos/thumb/img_7855.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-24 10:49:53",
+          "timeLabel": "10:49",
+          "latitude": 29.65724,
+          "longitude": 91.11778,
+          "altitude": 3299,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7857",
+          "filename": "IMG_7857.HEIC",
+          "fullUrl": "photos/full/img_7857.jpg",
+          "thumbUrl": "photos/thumb/img_7857.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-24 11:37:09",
+          "timeLabel": "11:37",
+          "latitude": 29.65832,
+          "longitude": 91.11668,
+          "altitude": 3712,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7860",
+          "filename": "IMG_7860.HEIC",
+          "fullUrl": "photos/full/img_7860.jpg",
+          "thumbUrl": "photos/thumb/img_7860.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-24 12:22:42",
+          "timeLabel": "12:22",
+          "latitude": 29.65496,
+          "longitude": 91.11797,
+          "altitude": 3652,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-17",
+      "index": 17,
+      "dayId": "day-06",
+      "date": "2026-11-25",
+      "mode": "road",
+      "title": "嘉黎阿扎镇 · 达孜村高原晨色",
+      "region": "那曲市 · 嘉黎县 · 阿扎镇达孜村",
+      "timeRange": "09:05 — 09:41",
+      "latitude": 30.59584,
+      "longitude": 93.48153,
+      "altitudeMin": 4052,
+      "altitudeMax": 4266,
+      "altitudeAvg": 4218,
+      "recommendedZoom": 11.8,
+      "note": "离开拉萨向东北深入那曲嘉黎县。清晨 09:05 在 4,260 米的高寒草原与河谷间行进，苍茫辽阔。",
+      "photos": [
+        {
+          "id": "img_7863",
+          "filename": "IMG_7863.HEIC",
+          "fullUrl": "photos/full/img_7863.jpg",
+          "thumbUrl": "photos/thumb/img_7863.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 09:05:05",
+          "timeLabel": "09:05",
+          "latitude": 30.6111,
+          "longitude": 93.42713,
+          "altitude": 4266,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7865",
+          "filename": "IMG_7865.HEIC",
+          "fullUrl": "photos/full/img_7865.jpg",
+          "thumbUrl": "photos/thumb/img_7865.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 09:18:28",
+          "timeLabel": "09:18",
+          "latitude": 30.59319,
+          "longitude": 93.46667,
+          "altitude": 4256,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7866",
+          "filename": "IMG_7866.HEIC",
+          "fullUrl": "photos/full/img_7866.jpg",
+          "thumbUrl": "photos/thumb/img_7866.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 09:18:45",
+          "timeLabel": "09:18",
+          "latitude": 30.5932,
+          "longitude": 93.46667,
+          "altitude": 4256,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7868",
+          "filename": "IMG_7868.HEIC",
+          "fullUrl": "photos/full/img_7868.jpg",
+          "thumbUrl": "photos/thumb/img_7868.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 09:19:11",
+          "timeLabel": "09:19",
+          "latitude": 30.5932,
+          "longitude": 93.46667,
+          "altitude": 4258,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7870",
+          "filename": "IMG_7870.HEIC",
+          "fullUrl": "photos/full/img_7870.jpg",
+          "thumbUrl": "photos/thumb/img_7870.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 09:41:55",
+          "timeLabel": "09:41",
+          "latitude": 30.58853,
+          "longitude": 93.58055,
+          "altitude": 4052,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-18",
+      "index": 18,
+      "dayId": "day-06",
+      "date": "2026-11-25",
+      "mode": "road",
+      "title": "嘉黎尼屋乡 · 切入念青唐古拉南麓",
+      "region": "那曲市 · 嘉黎县 · 尼屋乡",
+      "timeRange": "12:12 — 12:43",
+      "latitude": 30.3922,
+      "longitude": 93.59732,
+      "altitudeMin": 4081,
+      "altitudeMax": 4341,
+      "altitudeAvg": 4211,
+      "recommendedZoom": 12.2,
+      "note": "午间转入鲜为人知的尼屋乡路线，河谷逐渐收窄，沿途海拔在 4,081 至 4,341 米间起伏。",
+      "photos": [
+        {
+          "id": "img_7875",
+          "filename": "IMG_7875.HEIC",
+          "fullUrl": "photos/full/img_7875.jpg",
+          "thumbUrl": "photos/thumb/img_7875.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-25 12:12:10",
+          "timeLabel": "12:12",
+          "latitude": 30.38893,
+          "longitude": 93.62075,
+          "altitude": 4081,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7876",
+          "filename": "IMG_7876.HEIC",
+          "fullUrl": "photos/full/img_7876.jpg",
+          "thumbUrl": "photos/thumb/img_7876.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 12:43:02",
+          "timeLabel": "12:43",
+          "latitude": 30.39548,
+          "longitude": 93.57389,
+          "altitude": 4341,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-19",
+      "index": 19,
+      "dayId": "day-06",
+      "date": "2026-11-25",
+      "mode": "road",
+      "title": "尼屋乡深处 · 4,557m 秘境雪谷",
+      "region": "那曲市 · 嘉黎县 · 尼屋乡",
+      "timeRange": "13:49 — 14:42",
+      "latitude": 30.35335,
+      "longitude": 93.50583,
+      "altitudeMin": 4532,
+      "altitudeMax": 4557,
+      "altitudeAvg": 4548,
+      "recommendedZoom": 13.0,
+      "note": "13:49 深入尼屋乡海拔 4,557 米的高寒峡谷，四周雪山合围，远离常规旅游线路的原始荒野感扑面而来。",
+      "photos": [
+        {
+          "id": "img_7878",
+          "filename": "IMG_7878.HEIC",
+          "fullUrl": "photos/full/img_7878.jpg",
+          "thumbUrl": "photos/thumb/img_7878.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 13:49:02",
+          "timeLabel": "13:49",
+          "latitude": 30.3527,
+          "longitude": 93.50605,
+          "altitude": 4554,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7880",
+          "filename": "IMG_7880.HEIC",
+          "fullUrl": "photos/full/img_7880.jpg",
+          "thumbUrl": "photos/thumb/img_7880.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-25 13:49:50",
+          "timeLabel": "13:49",
+          "latitude": 30.3527,
+          "longitude": 93.50607,
+          "altitude": 4557,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7889",
+          "filename": "IMG_7889.HEIC",
+          "fullUrl": "photos/full/img_7889.jpg",
+          "thumbUrl": "photos/thumb/img_7889.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-25 14:42:57",
+          "timeLabel": "14:42",
+          "latitude": 30.35466,
+          "longitude": 93.50535,
+          "altitude": 4532,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-20",
+      "index": 20,
+      "dayId": "day-07",
+      "date": "2026-11-26",
+      "mode": "road",
+      "title": "波密八盖乡 · 进入易贡藏布上游",
+      "region": "林芝市 · 波密县 · 八盖乡",
+      "timeRange": "10:07 — 10:16",
+      "latitude": 30.44478,
+      "longitude": 94.10782,
+      "altitudeMin": 2993,
+      "altitudeMax": 3039,
+      "altitudeAvg": 3016,
+      "recommendedZoom": 12.4,
+      "note": "由嘉黎跨入林芝波密境内，海拔从四千多米陡降至 3,000 米上下，空气开始变得湿润而清冽。",
+      "photos": [
+        {
+          "id": "img_7898",
+          "filename": "IMG_7898.HEIC",
+          "fullUrl": "photos/full/img_7898.jpg",
+          "thumbUrl": "photos/thumb/img_7898.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-26 10:07:14",
+          "timeLabel": "10:07",
+          "latitude": 30.44161,
+          "longitude": 94.0953,
+          "altitude": null,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7900",
+          "filename": "IMG_7900.HEIC",
+          "fullUrl": "photos/full/img_7900.jpg",
+          "thumbUrl": "photos/thumb/img_7900.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 10:15:08",
+          "timeLabel": "10:15",
+          "latitude": 30.44615,
+          "longitude": 94.11325,
+          "altitude": 2993,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7901",
+          "filename": "IMG_7901.HEIC",
+          "fullUrl": "photos/full/img_7901.jpg",
+          "thumbUrl": "photos/thumb/img_7901.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 10:16:18",
+          "timeLabel": "10:16",
+          "latitude": 30.44658,
+          "longitude": 94.1149,
+          "altitude": 3039,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-21",
+      "index": 21,
+      "dayId": "day-07",
+      "date": "2026-11-26",
+      "mode": "road",
+      "title": "八盖乡日卡村 · 高山林线",
+      "region": "林芝市 · 波密县 · 八盖乡日卡村",
+      "timeRange": "11:57 — 12:20",
+      "latitude": 30.41617,
+      "longitude": 94.25782,
+      "altitudeMin": 3308,
+      "altitudeMax": 3374,
+      "altitudeAvg": 3345,
+      "recommendedZoom": 13.0,
+      "note": "正午停留于海拔 3,350 米的日卡村一带，针叶林海与高耸雪峰在蓝天下勾勒出藏东南特有的立体地貌。",
+      "photos": [
+        {
+          "id": "img_7911",
+          "filename": "IMG_7911.HEIC",
+          "fullUrl": "photos/full/img_7911.jpg",
+          "thumbUrl": "photos/thumb/img_7911.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-26 11:57:30",
+          "timeLabel": "11:57",
+          "latitude": 30.41552,
+          "longitude": 94.25748,
+          "altitude": 3374,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7912",
+          "filename": "IMG_7912.HEIC",
+          "fullUrl": "photos/full/img_7912.jpg",
+          "thumbUrl": "photos/thumb/img_7912.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 12:00:13",
+          "timeLabel": "12:00",
+          "latitude": 30.41623,
+          "longitude": 94.2583,
+          "altitude": 3308,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7913",
+          "filename": "IMG_7913.HEIC",
+          "fullUrl": "photos/full/img_7913.jpg",
+          "thumbUrl": "photos/thumb/img_7913.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 12:04:05",
+          "timeLabel": "12:04",
+          "latitude": 30.41646,
+          "longitude": 94.25856,
+          "altitude": 3336,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7914",
+          "filename": "IMG_7914.HEIC",
+          "fullUrl": "photos/full/img_7914.jpg",
+          "thumbUrl": "photos/thumb/img_7914.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-26 12:20:05",
+          "timeLabel": "12:20",
+          "latitude": 30.41649,
+          "longitude": 94.25694,
+          "altitude": 3363,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-22",
+      "index": 22,
+      "dayId": "day-07",
+      "date": "2026-11-26",
+      "mode": "road",
+      "title": "八盖乡龙普村 · 深谷驻足",
+      "region": "林芝市 · 波密县 · 八盖乡龙普村",
+      "timeRange": "13:11 — 13:39",
+      "latitude": 30.34586,
+      "longitude": 94.15043,
+      "altitudeMin": 3216,
+      "altitudeMax": 3219,
+      "altitudeAvg": 3217,
+      "recommendedZoom": 13.0,
+      "note": "午后在海拔 3,218 米的龙普村短暂停留，记录深山村落与静谧河谷的光影细节。",
+      "photos": [
+        {
+          "id": "img_7921",
+          "filename": "IMG_7921.HEIC",
+          "fullUrl": "photos/full/img_7921.jpg",
+          "thumbUrl": "photos/thumb/img_7921.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-26 13:11:36",
+          "timeLabel": "13:11",
+          "latitude": 30.34677,
+          "longitude": 94.15108,
+          "altitude": 3216,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7925",
+          "filename": "IMG_7925.HEIC",
+          "fullUrl": "photos/full/img_7925.jpg",
+          "thumbUrl": "photos/thumb/img_7925.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 13:39:10",
+          "timeLabel": "13:39",
+          "latitude": 30.34556,
+          "longitude": 94.15021,
+          "altitude": 3218,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7926",
+          "filename": "IMG_7926.HEIC",
+          "fullUrl": "photos/full/img_7926.jpg",
+          "thumbUrl": "photos/thumb/img_7926.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 13:39:16",
+          "timeLabel": "13:39",
+          "latitude": 30.34556,
+          "longitude": 94.15021,
+          "altitude": 3219,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7927",
+          "filename": "IMG_7927.HEIC",
+          "fullUrl": "photos/full/img_7927.jpg",
+          "thumbUrl": "photos/thumb/img_7927.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 13:39:31",
+          "timeLabel": "13:39",
+          "latitude": 30.34555,
+          "longitude": 94.15021,
+          "altitude": 3216,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-23",
+      "index": 23,
+      "dayId": "day-07",
+      "date": "2026-11-26",
+      "mode": "road",
+      "title": "易贡藏布峡谷一路下行",
+      "region": "林芝市 · 波密县 · 八盖乡下游",
+      "timeRange": "16:17",
+      "latitude": 30.33471,
+      "longitude": 94.49365,
+      "altitudeMin": 2653,
+      "altitudeMax": 2653,
+      "altitudeAvg": 2653,
+      "recommendedZoom": 11.8,
+      "note": "下午 16:17 顺着易贡藏布奔腾的河水继续下降，海拔跌破 2,700 米，林木愈发葱郁。",
+      "photos": [
+        {
+          "id": "img_7932",
+          "filename": "IMG_7932.HEIC",
+          "fullUrl": "photos/full/img_7932.jpg",
+          "thumbUrl": "photos/thumb/img_7932.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-26 16:17:16",
+          "timeLabel": "16:17",
+          "latitude": 30.33471,
+          "longitude": 94.49365,
+          "altitude": 2653,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-24",
+      "index": 24,
+      "dayId": "day-07",
+      "date": "2026-11-26",
+      "mode": "road",
+      "title": "易贡乡贡扎村 · 2,223m 暮色雪峰全景",
+      "region": "林芝市 · 波密县 · 易贡乡贡扎村",
+      "timeRange": "17:35 — 18:16",
+      "latitude": 30.25983,
+      "longitude": 94.80943,
+      "altitudeMin": 2223,
+      "altitudeMax": 2239,
+      "altitudeAvg": 2231,
+      "recommendedZoom": 12.6,
+      "note": "傍晚抵达全程海拔最低点 2,223 米。18:16 落日余晖精准点亮远方连绵雪山脊线，拍下壮阔的日照金山全景。",
+      "photos": [
+        {
+          "id": "img_7935",
+          "filename": "IMG_7935.HEIC",
+          "fullUrl": "photos/full/img_7935.jpg",
+          "thumbUrl": "photos/thumb/img_7935.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-26 17:35:03",
+          "timeLabel": "17:35",
+          "latitude": 30.26677,
+          "longitude": 94.79688,
+          "altitude": 2230,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7937",
+          "filename": "IMG_7937.HEIC",
+          "fullUrl": "photos/full/img_7937.jpg",
+          "thumbUrl": "photos/thumb/img_7937.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-26 17:38:01",
+          "timeLabel": "17:38",
+          "latitude": 30.27154,
+          "longitude": 94.8029,
+          "altitude": 2239,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7941",
+          "filename": "IMG_7941.HEIC",
+          "fullUrl": "photos/full/img_7941.jpg",
+          "thumbUrl": "photos/thumb/img_7941.jpg",
+          "width": 2048,
+          "height": 984,
+          "aspectRatio": 2.081,
+          "capturedAt": "2026-11-26 18:16:36",
+          "timeLabel": "18:16",
+          "latitude": 30.24116,
+          "longitude": 94.8285,
+          "altitude": 2223,
+          "gpsEstimated": false,
+          "isPanorama": true,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ],
+      "isLowestLandPoint": true
+    },
+    {
+      "id": "stop-25",
+      "index": 25,
+      "dayId": "day-08",
+      "date": "2026-11-27",
+      "mode": "road",
+      "title": "波密倾多镇 · 帕龙藏布北谷",
+      "region": "林芝市 · 波密县 · 倾多镇",
+      "timeRange": "11:51 — 12:57",
+      "latitude": 30.0256,
+      "longitude": 95.54337,
+      "altitudeMin": 3168,
+      "altitudeMax": 3290,
+      "altitudeAvg": 3244,
+      "recommendedZoom": 12.8,
+      "note": "次日正午行至波密倾多镇，海拔回升至 3,290 米，雪山倒映在安静的高原林谷之间。",
+      "photos": [
+        {
+          "id": "img_7944",
+          "filename": "IMG_7944.HEIC",
+          "fullUrl": "photos/full/img_7944.jpg",
+          "thumbUrl": "photos/thumb/img_7944.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 11:51:47",
+          "timeLabel": "11:51",
+          "latitude": 30.03858,
+          "longitude": 95.56124,
+          "altitude": 3168,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7947",
+          "filename": "IMG_7947.HEIC",
+          "fullUrl": "photos/full/img_7947.jpg",
+          "thumbUrl": "photos/thumb/img_7947.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 12:32:24",
+          "timeLabel": "12:32",
+          "latitude": 30.02047,
+          "longitude": 95.53727,
+          "altitude": 3290,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7949",
+          "filename": "IMG_7949.HEIC",
+          "fullUrl": "photos/full/img_7949.jpg",
+          "thumbUrl": "photos/thumb/img_7949.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 12:35:38",
+          "timeLabel": "12:35",
+          "latitude": 30.02038,
+          "longitude": 95.53725,
+          "altitude": 3289,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7952",
+          "filename": "IMG_7952.HEIC",
+          "fullUrl": "photos/full/img_7952.jpg",
+          "thumbUrl": "photos/thumb/img_7952.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 12:57:02",
+          "timeLabel": "12:57",
+          "latitude": 30.02298,
+          "longitude": 95.53771,
+          "altitude": 3231,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-26",
+      "index": 26,
+      "dayId": "day-08",
+      "date": "2026-11-27",
+      "mode": "road",
+      "title": "玉许乡亚它村 · 深入冰川支谷",
+      "region": "林芝市 · 波密县 · 玉许乡亚它村",
+      "timeRange": "13:42 — 14:27",
+      "latitude": 30.16768,
+      "longitude": 95.43387,
+      "altitudeMin": 2925,
+      "altitudeMax": 3024,
+      "altitudeAvg": 2969,
+      "recommendedZoom": 12.0,
+      "note": "午后转向玉许乡方向，在海拔 2,925 至 3,024 米的林间河谷一路向雪山腹地穿行。",
+      "photos": [
+        {
+          "id": "img_7956",
+          "filename": "IMG_7956.HEIC",
+          "fullUrl": "photos/full/img_7956.jpg",
+          "thumbUrl": "photos/thumb/img_7956.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 13:42:30",
+          "timeLabel": "13:42",
+          "latitude": 30.09969,
+          "longitude": 95.52275,
+          "altitude": 3024,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7957",
+          "filename": "IMG_7957.HEIC",
+          "fullUrl": "photos/full/img_7957.jpg",
+          "thumbUrl": "photos/thumb/img_7957.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-27 14:20:53",
+          "timeLabel": "14:20",
+          "latitude": 30.18934,
+          "longitude": 95.39817,
+          "altitude": 2925,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7960",
+          "filename": "IMG_7960.HEIC",
+          "fullUrl": "photos/full/img_7960.jpg",
+          "thumbUrl": "photos/thumb/img_7960.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 14:27:52",
+          "timeLabel": "14:27",
+          "latitude": 30.21402,
+          "longitude": 95.38071,
+          "altitude": 2957,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-27",
+      "index": 27,
+      "dayId": "day-08",
+      "date": "2026-11-27",
+      "mode": "road",
+      "title": "玉许乡则普村与谷村 · 秘境终段",
+      "region": "林芝市 · 波密县 · 玉许乡则普村 / 谷村",
+      "timeRange": "15:01 — 16:17",
+      "latitude": 30.3175,
+      "longitude": 95.31187,
+      "altitudeMin": 3288,
+      "altitudeMax": 3353,
+      "altitudeAvg": 3321,
+      "recommendedZoom": 12.2,
+      "note": "15:01 至 16:17 深入海拔 3,353 米的则普村与谷村一带，探访藏在波密深处的冰川谷地。",
+      "photos": [
+        {
+          "id": "img_7962",
+          "filename": "IMG_7962.HEIC",
+          "fullUrl": "photos/full/img_7962.jpg",
+          "thumbUrl": "photos/thumb/img_7962.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 15:01:39",
+          "timeLabel": "15:01",
+          "latitude": 30.2847,
+          "longitude": 95.2806,
+          "altitude": 3288,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7966",
+          "filename": "IMG_7966.HEIC",
+          "fullUrl": "photos/full/img_7966.jpg",
+          "thumbUrl": "photos/thumb/img_7966.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 15:17:33",
+          "timeLabel": "15:17",
+          "latitude": 30.29476,
+          "longitude": 95.27717,
+          "altitude": 3322,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7971",
+          "filename": "IMG_7971.HEIC",
+          "fullUrl": "photos/full/img_7971.jpg",
+          "thumbUrl": "photos/thumb/img_7971.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-27 16:17:53",
+          "timeLabel": "16:17",
+          "latitude": 30.37304,
+          "longitude": 95.37784,
+          "altitude": 3353,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-28",
+      "index": 28,
+      "dayId": "day-09",
+      "date": "2026-11-28",
+      "mode": "road",
+      "title": "墨脱公路 · 帮辛乡至扎木镇晨曦",
+      "region": "林芝市 · 墨脱县帮辛乡 → 波密县扎木镇",
+      "timeRange": "08:08 — 10:37",
+      "latitude": 29.79058,
+      "longitude": 95.70579,
+      "altitudeMin": 2727,
+      "altitudeMax": 3774,
+      "altitudeAvg": 3278,
+      "recommendedZoom": 11.4,
+      "note": "清晨 08:08 从 3,334 米爬升至 3,774 米再降至 2,727 米，穿越云雾与雪岭交错的扎墨公路段。",
+      "photos": [
+        {
+          "id": "img_7975",
+          "filename": "IMG_7975.HEIC",
+          "fullUrl": "photos/full/img_7975.jpg",
+          "thumbUrl": "photos/thumb/img_7975.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 08:08:45",
+          "timeLabel": "08:08",
+          "latitude": 29.72933,
+          "longitude": 95.66521,
+          "altitude": 3334,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7976",
+          "filename": "IMG_7976.HEIC",
+          "fullUrl": "photos/full/img_7976.jpg",
+          "thumbUrl": "photos/thumb/img_7976.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 09:46:33",
+          "timeLabel": "09:46",
+          "latitude": 29.77175,
+          "longitude": 95.69953,
+          "altitude": 3774,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7977",
+          "filename": "IMG_7977.HEIC",
+          "fullUrl": "photos/full/img_7977.jpg",
+          "thumbUrl": "photos/thumb/img_7977.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 10:37:29",
+          "timeLabel": "10:37",
+          "latitude": 29.87065,
+          "longitude": 95.75265,
+          "altitude": 2727,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-29",
+      "index": 29,
+      "dayId": "day-09",
+      "date": "2026-11-28",
+      "mode": "road",
+      "title": "鲁朗巴嘎村 · 重返 318 国道",
+      "region": "林芝市 · 巴宜区 · 鲁朗镇巴嘎村",
+      "timeRange": "13:33",
+      "latitude": 29.9974,
+      "longitude": 94.73783,
+      "altitudeMin": 2683,
+      "altitudeMax": 2683,
+      "altitudeAvg": 2683,
+      "recommendedZoom": 11.8,
+      "note": "午后 13:33 经通麦重返鲁朗林海门户巴嘎村（海拔 2,683 米），准备最后一次翻越四千米山口。",
+      "photos": [
+        {
+          "id": "img_7981",
+          "filename": "IMG_7981.HEIC",
+          "fullUrl": "photos/full/img_7981.jpg",
+          "thumbUrl": "photos/thumb/img_7981.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-28 13:33:26",
+          "timeLabel": "13:33",
+          "latitude": 29.9974,
+          "longitude": 94.73783,
+          "altitude": 2683,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-30",
+      "index": 30,
+      "dayId": "day-09",
+      "date": "2026-11-28",
+      "mode": "road",
+      "title": "色季拉山 · 4,475m 云端隘口",
+      "region": "林芝市 · 巴宜区 · 鲁朗镇色季拉山",
+      "timeRange": "15:00 — 15:15",
+      "latitude": 29.58488,
+      "longitude": 94.72182,
+      "altitudeMin": 4290,
+      "altitudeMax": 4475,
+      "altitudeAvg": 4352,
+      "recommendedZoom": 13.0,
+      "note": "15:00 翻越色季拉山高海拔观景段（4,290–4,475 米），远眺雅鲁藏布大峡谷方向的群峰轮廓。",
+      "photos": [
+        {
+          "id": "img_7982",
+          "filename": "IMG_7982.HEIC",
+          "fullUrl": "photos/full/img_7982.jpg",
+          "thumbUrl": "photos/thumb/img_7982.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 15:00:15",
+          "timeLabel": "15:00",
+          "latitude": 29.58816,
+          "longitude": 94.72545,
+          "altitude": 4290,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7984",
+          "filename": "IMG_7984.HEIC",
+          "fullUrl": "photos/full/img_7984.jpg",
+          "thumbUrl": "photos/thumb/img_7984.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-28 15:01:18",
+          "timeLabel": "15:01",
+          "latitude": 29.58811,
+          "longitude": 94.72545,
+          "altitude": 4290,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7986",
+          "filename": "IMG_7986.HEIC",
+          "fullUrl": "photos/full/img_7986.jpg",
+          "thumbUrl": "photos/thumb/img_7986.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 15:15:28",
+          "timeLabel": "15:15",
+          "latitude": 29.57838,
+          "longitude": 94.71456,
+          "altitude": 4475,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-31",
+      "index": 31,
+      "dayId": "day-09",
+      "date": "2026-11-28",
+      "mode": "road",
+      "title": "派镇雅鲁藏布大峡谷 · 南迦巴瓦日照金山",
+      "region": "林芝市 · 米林市 · 派镇隆白 / 索松村一带",
+      "timeRange": "18:34 — 19:52",
+      "latitude": 29.60675,
+      "longitude": 94.8976,
+      "altitudeMin": 3058,
+      "altitudeMax": 3159,
+      "altitudeAvg": 3109,
+      "recommendedZoom": 12.8,
+      "note": "傍晚 18:34 至 19:52 守候在海拔 3,159 米的峡谷台地。天空澄澈无云，7,782 米的南迦巴瓦峰毫无保留地展现整片日照金山，为陆地行程画上最震撼的句号。",
+      "photos": [
+        {
+          "id": "img_7992",
+          "filename": "IMG_7992.HEIC",
+          "fullUrl": "photos/full/img_7992.jpg",
+          "thumbUrl": "photos/thumb/img_7992.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 18:34:56",
+          "timeLabel": "18:34",
+          "latitude": 29.5612,
+          "longitude": 94.87982,
+          "altitude": 3058,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7996",
+          "filename": "IMG_7996.HEIC",
+          "fullUrl": "photos/full/img_7996.jpg",
+          "thumbUrl": "photos/thumb/img_7996.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 19:02:12",
+          "timeLabel": "19:02",
+          "latitude": 29.62075,
+          "longitude": 94.89528,
+          "altitude": 3086,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7997",
+          "filename": "IMG_7997.HEIC",
+          "fullUrl": "photos/full/img_7997.jpg",
+          "thumbUrl": "photos/thumb/img_7997.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 19:02:16",
+          "timeLabel": "19:02",
+          "latitude": 29.62075,
+          "longitude": 94.89528,
+          "altitude": 3086,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_7999",
+          "filename": "IMG_7999.HEIC",
+          "fullUrl": "photos/full/img_7999.jpg",
+          "thumbUrl": "photos/thumb/img_7999.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 19:07:21",
+          "timeLabel": "19:07",
+          "latitude": 29.61553,
+          "longitude": 94.90884,
+          "altitude": 3159,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_8005",
+          "filename": "IMG_8005.HEIC",
+          "fullUrl": "photos/full/img_8005.jpg",
+          "thumbUrl": "photos/thumb/img_8005.jpg",
+          "width": 2048,
+          "height": 1536,
+          "aspectRatio": 1.333,
+          "capturedAt": "2026-11-28 19:52:14",
+          "timeLabel": "19:52",
+          "latitude": 29.61554,
+          "longitude": 94.90879,
+          "altitude": 3155,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    },
+    {
+      "id": "stop-32",
+      "index": 32,
+      "dayId": "day-10",
+      "date": "2026-11-29",
+      "mode": "flight",
+      "title": "云端告别 · 林芝起飞 6,328m 航拍",
+      "region": "林芝市 · 巴宜区布久乡上空",
+      "timeRange": "12:04 — 12:07",
+      "latitude": 29.60186,
+      "longitude": 94.40195,
+      "altitudeMin": 5800,
+      "altitudeMax": 6500,
+      "altitudeAvg": 6209,
+      "recommendedZoom": 9.0,
+      "note": "12:04 自林芝米林机场起飞爬升至 6,328 米，隔着舷窗最后一次俯瞰连绵雪峰与深切峡谷，十日雪域之行圆满收官。",
+      "photos": [
+        {
+          "id": "img_8006",
+          "filename": "IMG_8006.HEIC",
+          "fullUrl": "photos/full/img_8006.jpg",
+          "thumbUrl": "photos/thumb/img_8006.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-29 12:04:49",
+          "timeLabel": "12:04",
+          "latitude": 29.592,
+          "longitude": 94.382,
+          "altitude": 5800,
+          "gpsEstimated": true,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_8007",
+          "filename": "IMG_8007.JPG",
+          "fullUrl": "photos/full/img_8007.jpg",
+          "thumbUrl": "photos/thumb/img_8007.jpg",
+          "width": 1152,
+          "height": 2048,
+          "aspectRatio": 0.562,
+          "capturedAt": "2026-11-29 12:07:11",
+          "timeLabel": "12:07",
+          "latitude": 29.60258,
+          "longitude": 94.40286,
+          "altitude": 6328,
+          "gpsEstimated": false,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        },
+        {
+          "id": "img_8009",
+          "filename": "IMG_8009.HEIC",
+          "fullUrl": "photos/full/img_8009.jpg",
+          "thumbUrl": "photos/thumb/img_8009.jpg",
+          "width": 1536,
+          "height": 2048,
+          "aspectRatio": 0.75,
+          "capturedAt": "2026-11-29 12:07:54",
+          "timeLabel": "12:07",
+          "latitude": 29.611,
+          "longitude": 94.421,
+          "altitude": 6500,
+          "gpsEstimated": true,
+          "isPanorama": false,
+          "camera": "iPhone 16 Pro Max"
+        }
+      ]
+    }
+  ],
+  "routes": {
+    "landCoordinates": [
+      [
+        93.94113,
+        30.00448
+      ],
+      [
+        93.94005,
+        30.00449
+      ],
+      [
+        93.96491,
+        30.00402
+      ],
+      [
+        93.98865,
+        30.00969
+      ],
+      [
+        93.97201,
+        30.01056
+      ],
+      [
+        94.03518,
+        30.01597
+      ],
+      [
+        94.08554,
+        30.04161
+      ],
+      [
+        94.09087,
+        30.04376
+      ],
+      [
+        94.14262,
+        30.07222
+      ],
+      [
+        94.17413,
+        30.09962
+      ],
+      [
+        94.1855,
+        30.10736
+      ],
+      [
+        93.97801,
+        30.2047
+      ],
+      [
+        93.98013,
+        30.00123
+      ],
+      [
+        93.60603,
+        30.09633
+      ],
+      [
+        92.3728,
+        29.78056
+      ],
+      [
+        92.37509,
+        29.78025
+      ],
+      [
+        92.37573,
+        29.77969
+      ],
+      [
+        92.37668,
+        29.51195
+      ],
+      [
+        92.03803,
+        28.8339
+      ],
+      [
+        91.9105,
+        28.81188
+      ],
+      [
+        91.91147,
+        28.81025
+      ],
+      [
+        91.7615,
+        28.79149
+      ],
+      [
+        90.9641,
+        28.98123
+      ],
+      [
+        90.92166,
+        29.0408
+      ],
+      [
+        90.89499,
+        29.29161
+      ],
+      [
+        91.11805,
+        29.65638
+      ],
+      [
+        91.11778,
+        29.65724
+      ],
+      [
+        91.11668,
+        29.65832
+      ],
+      [
+        91.11797,
+        29.65496
+      ],
+      [
+        93.42713,
+        30.6111
+      ],
+      [
+        93.46667,
+        30.59319
+      ],
+      [
+        93.58055,
+        30.58853
+      ],
+      [
+        93.62075,
+        30.38893
+      ],
+      [
+        93.57389,
+        30.39548
+      ],
+      [
+        93.50605,
+        30.3527
+      ],
+      [
+        93.50535,
+        30.35466
+      ],
+      [
+        94.0953,
+        30.44161
+      ],
+      [
+        94.11325,
+        30.44615
+      ],
+      [
+        94.1149,
+        30.44658
+      ],
+      [
+        94.25748,
+        30.41552
+      ],
+      [
+        94.2583,
+        30.41623
+      ],
+      [
+        94.25694,
+        30.41649
+      ],
+      [
+        94.15108,
+        30.34677
+      ],
+      [
+        94.15021,
+        30.34556
+      ],
+      [
+        94.49365,
+        30.33471
+      ],
+      [
+        94.79688,
+        30.26677
+      ],
+      [
+        94.8029,
+        30.27154
+      ],
+      [
+        94.8285,
+        30.24116
+      ],
+      [
+        95.56124,
+        30.03858
+      ],
+      [
+        95.53727,
+        30.02047
+      ],
+      [
+        95.53771,
+        30.02298
+      ],
+      [
+        95.52275,
+        30.09969
+      ],
+      [
+        95.39817,
+        30.18934
+      ],
+      [
+        95.38071,
+        30.21402
+      ],
+      [
+        95.2806,
+        30.2847
+      ],
+      [
+        95.27717,
+        30.29476
+      ],
+      [
+        95.37784,
+        30.37304
+      ],
+      [
+        95.66521,
+        29.72933
+      ],
+      [
+        95.69953,
+        29.77175
+      ],
+      [
+        95.75265,
+        29.87065
+      ],
+      [
+        94.73783,
+        29.9974
+      ],
+      [
+        94.72545,
+        29.58816
+      ],
+      [
+        94.71456,
+        29.57838
+      ],
+      [
+        94.87982,
+        29.5612
+      ],
+      [
+        94.89528,
+        29.62075
+      ],
+      [
+        94.90884,
+        29.61553
+      ]
+    ],
+    "outboundFlightCoordinates": [
+      [
+        103.97753,
+        30.56893
+      ],
+      [
+        103.71464,
+        30.60712
+      ],
+      [
+        103.45175,
+        30.64249
+      ],
+      [
+        103.18886,
+        30.67505
+      ],
+      [
+        102.92597,
+        30.7048
+      ],
+      [
+        102.66308,
+        30.73173
+      ],
+      [
+        102.40019,
+        30.75586
+      ],
+      [
+        102.1373,
+        30.77717
+      ],
+      [
+        101.87441,
+        30.79566
+      ],
+      [
+        101.61153,
+        30.81135
+      ],
+      [
+        101.34864,
+        30.82422
+      ],
+      [
+        101.08575,
+        30.83428
+      ],
+      [
+        100.82286,
+        30.84153
+      ],
+      [
+        100.55997,
+        30.84597
+      ],
+      [
+        100.29708,
+        30.84759
+      ],
+      [
+        100.03419,
+        30.8464
+      ],
+      [
+        99.7713,
+        30.8424
+      ],
+      [
+        99.75231,
+        30.86372
+      ],
+      [
+        99.73332,
+        30.88224
+      ],
+      [
+        99.71433,
+        30.89794
+      ],
+      [
+        99.69534,
+        30.91082
+      ],
+      [
+        99.67635,
+        30.9209
+      ],
+      [
+        99.65736,
+        30.92816
+      ],
+      [
+        99.63837,
+        30.93261
+      ],
+      [
+        99.61938,
+        30.93425
+      ],
+      [
+        99.6004,
+        30.93307
+      ],
+      [
+        99.58141,
+        30.92908
+      ],
+      [
+        99.56242,
+        30.92228
+      ],
+      [
+        99.54343,
+        30.91267
+      ],
+      [
+        99.52444,
+        30.90024
+      ],
+      [
+        99.50545,
+        30.885
+      ],
+      [
+        99.48646,
+        30.86695
+      ],
+      [
+        99.46747,
+        30.84609
+      ],
+      [
+        99.25343,
+        30.84094
+      ],
+      [
+        99.03939,
+        30.83298
+      ],
+      [
+        98.82535,
+        30.8222
+      ],
+      [
+        98.61131,
+        30.80861
+      ],
+      [
+        98.39726,
+        30.79221
+      ],
+      [
+        98.18322,
+        30.773
+      ],
+      [
+        97.96918,
+        30.75097
+      ],
+      [
+        97.75514,
+        30.72613
+      ],
+      [
+        97.5411,
+        30.69848
+      ],
+      [
+        97.32706,
+        30.66801
+      ],
+      [
+        97.11302,
+        30.63474
+      ],
+      [
+        96.89898,
+        30.59865
+      ],
+      [
+        96.68493,
+        30.55975
+      ],
+      [
+        96.47089,
+        30.51803
+      ],
+      [
+        96.25685,
+        30.47351
+      ],
+      [
+        96.04281,
+        30.42617
+      ],
+      [
+        95.91247,
+        30.40932
+      ],
+      [
+        95.78213,
+        30.39123
+      ],
+      [
+        95.65179,
+        30.37188
+      ],
+      [
+        95.52144,
+        30.35128
+      ],
+      [
+        95.3911,
+        30.32944
+      ],
+      [
+        95.26076,
+        30.30634
+      ],
+      [
+        95.13042,
+        30.28199
+      ],
+      [
+        95.00008,
+        30.25639
+      ],
+      [
+        94.86974,
+        30.22955
+      ],
+      [
+        94.7394,
+        30.20145
+      ],
+      [
+        94.60906,
+        30.1721
+      ],
+      [
+        94.47871,
+        30.14151
+      ],
+      [
+        94.34837,
+        30.10966
+      ],
+      [
+        94.21803,
+        30.07656
+      ],
+      [
+        94.08769,
+        30.04222
+      ],
+      [
+        93.95735,
+        30.00662
+      ]
+    ],
+    "returnFlightCoordinates": [
+      [
+        94.8976,
+        29.60675
+      ],
+      [
+        94.87282,
+        29.61126
+      ],
+      [
+        94.84804,
+        29.61526
+      ],
+      [
+        94.82325,
+        29.61877
+      ],
+      [
+        94.79847,
+        29.62177
+      ],
+      [
+        94.77369,
+        29.62428
+      ],
+      [
+        94.7489,
+        29.62628
+      ],
+      [
+        94.72412,
+        29.62779
+      ],
+      [
+        94.69934,
+        29.62879
+      ],
+      [
+        94.67456,
+        29.6293
+      ],
+      [
+        94.64978,
+        29.62931
+      ],
+      [
+        94.62499,
+        29.62881
+      ],
+      [
+        94.60021,
+        29.62782
+      ],
+      [
+        94.57543,
+        29.62632
+      ],
+      [
+        94.55065,
+        29.62433
+      ],
+      [
+        94.52586,
+        29.62183
+      ],
+      [
+        94.50108,
+        29.61884
+      ],
+      [
+        94.4763,
+        29.61534
+      ],
+      [
+        94.45152,
+        29.61135
+      ],
+      [
+        94.42673,
+        29.60685
+      ],
+      [
+        94.40195,
+        29.60186
+      ],
+      [
+        94.88073,
+        29.60746
+      ],
+      [
+        95.35951,
+        29.61757
+      ],
+      [
+        95.83829,
+        29.63217
+      ],
+      [
+        96.31707,
+        29.65127
+      ],
+      [
+        96.79584,
+        29.67488
+      ],
+      [
+        97.27462,
+        29.70298
+      ],
+      [
+        97.7534,
+        29.73558
+      ],
+      [
+        98.23218,
+        29.77269
+      ],
+      [
+        98.71096,
+        29.81429
+      ],
+      [
+        99.18974,
+        29.86039
+      ],
+      [
+        99.66852,
+        29.911
+      ],
+      [
+        100.1473,
+        29.9661
+      ],
+      [
+        100.62608,
+        30.02571
+      ],
+      [
+        101.10486,
+        30.08981
+      ],
+      [
+        101.58363,
+        30.15841
+      ],
+      [
+        102.06241,
+        30.23152
+      ],
+      [
+        102.54119,
+        30.30912
+      ],
+      [
+        103.01997,
+        30.39122
+      ],
+      [
+        103.49875,
+        30.47783
+      ],
+      [
+        103.97753,
+        30.56893
+      ]
+    ]
+  }
+}
